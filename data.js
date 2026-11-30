@@ -20,11 +20,11 @@ const WORLDS = [
       "note": ""
      },
      {
-      "t": "البحث عن شرح عربي طويل",
-      "u": "https://www.youtube.com/results?search_query=%D8%A7%D9%84%D8%B7%D8%B1%D9%8A%D9%82%20%D8%A5%D9%84%D9%89%20%D8%AF%D8%A7%D8%B1%D9%83%20%D8%B3%D9%88%D9%84%D8%B2%203%20%D9%84%D9%88%D8%B1%20%D8%B9%D8%B1%D8%A8%D9%8A",
-      "lang": "عربي مطلوب",
-      "kind": "بحث فقط",
-      "note": "لم يُحدد فيديو مباشر بعد"
+      "t": "عبديع • قصة دارك سولز 3",
+      "u": "https://www.youtube.com/watch?v=22V-kq7sw94",
+      "lang": "عربي",
+      "kind": "رابط مباشر",
+      "note": ""
      }
     ],
     "img": "assets/souls/dark-souls.webp",
@@ -45,11 +45,11 @@ const WORLDS = [
       "note": ""
      },
      {
-      "t": "البحث عن شرح عربي طويل",
-      "u": "https://www.youtube.com/results?search_query=%D8%B9%D8%A8%D8%AF%D9%8A%D8%B9%20%D8%B4%D8%B1%D8%AD%20%D9%82%D8%B5%D8%A9%20%D8%AB%D9%84%D8%A7%D8%AB%D9%8A%D8%A9%20%D8%AF%D8%A7%D8%B1%D9%83%20%D8%B3%D9%88%D9%84%D8%B2%20%D8%A8%D8%A7%D9%84%D9%83%D8%A7%D9%85%D9%84",
-      "lang": "عربي مطلوب",
-      "kind": "بحث فقط",
-      "note": "لم يُحدد فيديو مباشر بعد"
+      "t": "Gaming Gambler • ملخص كامل لقصة السلسلة",
+      "u": "https://www.youtube.com/watch?v=AnEG_qIda5U",
+      "lang": "عربي",
+      "kind": "رابط مباشر",
+      "note": ""
      }
     ],
     "img": "assets/souls/dark-souls.webp",
@@ -70,11 +70,11 @@ const WORLDS = [
       "note": ""
      },
      {
-      "t": "البحث عن شرح عربي طويل",
-      "u": "https://www.youtube.com/results?search_query=%D8%B9%D8%A8%D8%AF%D9%8A%D8%B9%20%D8%B4%D8%B1%D8%AD%20%D9%82%D8%B5%D8%A9%20%D8%AF%D9%8A%D9%85%D9%88%D9%86%20%D8%B3%D9%88%D9%84%D8%B2",
-      "lang": "عربي مطلوب",
-      "kind": "بحث فقط",
-      "note": "لم يُحدد فيديو مباشر بعد"
+      "t": "Jadco Gamers • قصة Demon's Souls الكاملة",
+      "u": "https://www.youtube.com/watch?v=El1JUCaZ6kk",
+      "lang": "عربي",
+      "kind": "رابط مباشر",
+      "note": ""
      }
     ],
     "img": "assets/souls/demons-souls.webp",
@@ -95,11 +95,11 @@ const WORLDS = [
       "note": ""
      },
      {
-      "t": "البحث عن شرح عربي طويل",
-      "u": "https://www.youtube.com/results?search_query=%D8%B9%D8%A8%D8%AF%D9%8A%D8%B9%20%D8%B4%D8%B1%D8%AD%20%D9%82%D8%B5%D8%A9%20%D8%B3%D9%8A%D9%83%D9%8A%D8%B1%D9%88",
-      "lang": "عربي مطلوب",
-      "kind": "بحث فقط",
-      "note": "لم يُحدد فيديو مباشر بعد"
+      "t": "Alejandro • قصة سيكيرو وشرح النهايات",
+      "u": "https://www.youtube.com/watch?v=JweIk-RwcSs",
+      "lang": "عربي",
+      "kind": "رابط مباشر",
+      "note": ""
      }
     ],
     "img": "assets/souls/sekiro.webp",
@@ -120,11 +120,11 @@ const WORLDS = [
       "note": ""
      },
      {
-      "t": "البحث عن شرح عربي طويل",
-      "u": "https://www.youtube.com/results?search_query=%D8%B9%D8%A8%D8%AF%D9%8A%D8%B9%20%D8%B1%D9%8A%D9%85%D9%8A%D9%83%20%D9%84%D8%B4%D8%B1%D8%AD%20%D9%82%D8%B5%D8%A9%20%D8%A8%D9%84%D9%88%D8%AF%D8%A8%D9%88%D8%B1%D9%86",
-      "lang": "عربي مطلوب",
-      "kind": "بحث فقط",
-      "note": "لم يُحدد فيديو مباشر بعد"
+      "t": "غونيتا • قصة بلودبورن الكاملة",
+      "u": "https://www.youtube.com/watch?v=eWl3-cbZC6o",
+      "lang": "عربي",
+      "kind": "رابط مباشر",
+      "note": ""
      }
     ],
     "img": "assets/souls/bloodborne.webp",
@@ -145,11 +145,11 @@ const WORLDS = [
       "note": ""
      },
      {
-      "t": "البحث عن شرح عربي طويل",
-      "u": "https://www.youtube.com/results?search_query=%D8%B9%D8%A8%D8%AF%D9%8A%D8%B9%20%D8%B4%D8%B1%D8%AD%20%D9%82%D8%B5%D8%A9%20%D8%A7%D9%8A%D9%84%D8%AF%D9%86%20%D8%B1%D9%8A%D9%86%D8%AC",
-      "lang": "عربي مطلوب",
-      "kind": "بحث فقط",
-      "note": "لم يُحدد فيديو مباشر بعد"
+      "t": "عبديع • قصة إلدن رينج بالكامل مع الإضافة",
+      "u": "https://www.youtube.com/watch?v=y2gRDClSAN0",
+      "lang": "عربي",
+      "kind": "رابط مباشر",
+      "note": ""
      }
     ],
     "img": "assets/souls/elden-ring.webp",
@@ -170,11 +170,11 @@ const WORLDS = [
       "note": ""
      },
      {
-      "t": "البحث عن شرح عربي طويل",
-      "u": "https://www.youtube.com/results?search_query=%D9%86%D8%B8%D8%B1%D8%A9%20%D8%AC%D9%8A%D9%84%D9%8A%D9%86%20%D9%82%D8%B5%D8%A9%20%D8%A5%D9%84%D8%AF%D9%86%20%D8%B1%D9%8A%D9%86%D8%AC%20%D8%B4%D8%B1%D8%AD%20%D8%B9%D8%B1%D8%A8%D9%8A",
-      "lang": "عربي مطلوب",
-      "kind": "بحث فقط",
-      "note": "لم يُحدد فيديو مباشر بعد"
+      "t": "بلايمور ميديا • أحداث قصة إلدن رينج",
+      "u": "https://www.youtube.com/watch?v=cUebHCIC7jk",
+      "lang": "عربي",
+      "kind": "رابط مباشر",
+      "note": ""
      }
     ],
     "img": "assets/souls/elden-ring.webp",
@@ -195,11 +195,11 @@ const WORLDS = [
       "note": ""
      },
      {
-      "t": "البحث عن شرح عربي طويل",
-      "u": "https://www.youtube.com/results?search_query=%D8%B9%D8%A8%D8%AF%D9%8A%D8%B9%20%D8%B4%D8%B1%D8%AD%20%D9%82%D8%B5%D8%A9%20%D8%A7%D8%B6%D8%A7%D9%81%D8%A9%20%D8%A7%D9%84%D8%AF%D9%86%20%D8%B1%D9%8A%D9%86%D8%AC%20Shadow%20of%20the%20Erdtree",
-      "lang": "عربي مطلوب",
-      "kind": "بحث فقط",
-      "note": "لم يُحدد فيديو مباشر بعد"
+      "t": "SmoughTown • شرح قصة Shadow of the Erdtree ونهايتها",
+      "u": "https://www.youtube.com/watch?v=StWOECzhSik",
+      "lang": "عربي",
+      "kind": "رابط مباشر",
+      "note": ""
      }
     ],
     "img": "assets/souls/elden-ring.webp",
