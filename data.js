@@ -617,11 +617,11 @@ const WORLDS = [
       "note": ""
      },
      {
-      "t": "البحث عن شرح عربي طويل",
-      "u": "https://www.youtube.com/results?search_query=Story%20of%20Tales%20%D8%B3%D9%84%D8%B3%D9%84%D8%A9%20%D9%82%D8%B5%D8%A9%20%D9%88%D8%A7%D8%B1%D9%83%D8%B1%D8%A7%D9%81%D8%AA%20%D8%A7%D9%84%D8%AD%D9%84%D9%82%D8%A9%201",
-      "lang": "عربي مطلوب",
-      "kind": "بحث فقط",
-      "note": "لم يُحدد فيديو مباشر بعد"
+      "t": "Story of Tales • الجزء 1 من السلسلة",
+      "u": "https://www.youtube.com/watch?v=OOI-FmPfUoo",
+      "lang": "عربي",
+      "kind": "رابط مباشر",
+      "note": ""
      }
     ],
     "img": "assets/worlds/warcraft.webp",
@@ -635,18 +635,18 @@ const WORLDS = [
     "desc": "التيتانز، الفراغ، النور، الفوضى، الحياة والموت.",
     "vs": [
      {
-      "t": "البحث عن شرح عربي طويل",
-      "u": "https://www.youtube.com/results?search_query=Story%20of%20Tales%20%D9%82%D8%B5%D8%A9%20%D9%88%D8%A7%D8%B1%D9%83%D8%B1%D8%A7%D9%81%D8%AA%20%D9%86%D8%B4%D8%A3%D8%A9%20%D8%A7%D9%84%D9%83%D9%88%D9%86%20%D9%88%D8%A7%D9%84%D9%82%D9%88%D9%89%20%D8%A7%D9%84%D8%B3%D8%AA",
-      "lang": "عربي مطلوب",
-      "kind": "بحث فقط",
-      "note": "لم يُحدد فيديو مباشر بعد"
+      "t": "Warcraft's Cosmology 101",
+      "u": "https://www.youtube.com/watch?v=OB_ncXRe9kM",
+      "lang": "إنجليزي",
+      "kind": "رابط مباشر",
+      "note": "بديل إنجليزي"
      },
      {
-      "t": "بحث عن بديل إنجليزي مفصل",
-      "u": "https://www.youtube.com/results?search_query=Warcraft%20lore%20cosmos%20%D9%86%D8%B4%D8%A3%D8%A9%20%D8%A7%D9%84%D9%83%D9%88%D9%86%20%D9%88%D8%A7%D9%84%D9%82%D9%88%D9%89%20%D8%A7%D9%84%D8%B3%D8%AA%20Nobbel87",
-      "lang": "إنجليزي مطلوب",
-      "kind": "بحث فقط",
-      "note": "بديل عند عدم توفر شرح عربي"
+      "t": "Nobbel87 • القصة الكاملة لعالم ووركرافت",
+      "u": "https://www.youtube.com/watch?v=bQ__nRnO2mE",
+      "lang": "عربي",
+      "kind": "رابط مباشر",
+      "note": ""
      }
     ],
     "img": "assets/worlds/warcraft.webp",
@@ -660,18 +660,18 @@ const WORLDS = [
     "desc": "التيتانز وحراسهم وإمبراطورية الآلهة القديمة.",
     "vs": [
      {
-      "t": "البحث عن شرح عربي طويل",
-      "u": "https://www.youtube.com/results?search_query=Story%20of%20Tales%20%D9%82%D8%B5%D8%A9%20%D9%88%D8%A7%D8%B1%D9%83%D8%B1%D8%A7%D9%81%D8%AA%20%D8%AA%D8%B4%D9%83%D9%8A%D9%84%20%D8%A3%D8%B2%D9%8A%D8%B1%D9%88%D8%AB%20%D9%88%D8%A7%D9%84%D8%A2%D9%84%D9%87%D8%A9%20%D8%A7%D9%84%D9%82%D8%AF%D9%8A%D9%85%D8%A9",
-      "lang": "عربي مطلوب",
-      "kind": "بحث فقط",
-      "note": "لم يُحدد فيديو مباشر بعد"
+      "t": "Every Old God Explained (Platinum WoW)",
+      "u": "https://www.youtube.com/watch?v=JD-J1luYPT0",
+      "lang": "إنجليزي",
+      "kind": "رابط مباشر",
+      "note": "بديل إنجليزي"
      },
      {
-      "t": "بحث عن بديل إنجليزي مفصل",
-      "u": "https://www.youtube.com/results?search_query=Warcraft%20lore%20azeroth%20%D8%AA%D8%B4%D9%83%D9%8A%D9%84%20%D8%A3%D8%B2%D9%8A%D8%B1%D9%88%D8%AB%20%D9%88%D8%A7%D9%84%D8%A2%D9%84%D9%87%D8%A9%20%D8%A7%D9%84%D9%82%D8%AF%D9%8A%D9%85%D8%A9%20Nobbel87",
-      "lang": "إنجليزي مطلوب",
-      "kind": "بحث فقط",
-      "note": "بديل عند عدم توفر شرح عربي"
+      "t": "Hezoka • قصة وور كرافت الكاملة (الجزء 1)",
+      "u": "https://www.youtube.com/watch?v=w7lDFDj1vzo",
+      "lang": "عربي",
+      "kind": "رابط مباشر",
+      "note": ""
      }
     ],
     "img": "assets/worlds/warcraft.webp",
@@ -685,18 +685,18 @@ const WORLDS = [
     "desc": "نشأة الفيلق وسقوط العوالم.",
     "vs": [
      {
-      "t": "البحث عن شرح عربي طويل",
-      "u": "https://www.youtube.com/results?search_query=Story%20of%20Tales%20%D9%82%D8%B5%D8%A9%20%D9%88%D8%A7%D8%B1%D9%83%D8%B1%D8%A7%D9%81%D8%AA%20%D8%B3%D8%A7%D8%B1%D8%BA%D9%8A%D8%B1%D8%A7%D8%B3%20%D9%88%D8%A7%D9%84%D9%81%D9%8A%D9%84%D9%82%20%D8%A7%D9%84%D9%85%D8%AD%D8%AA%D8%B1%D9%82",
-      "lang": "عربي مطلوب",
-      "kind": "بحث فقط",
-      "note": "لم يُحدد فيديو مباشر بعد"
+      "t": "Sargeras & The Burning Legion (Lore Whore)",
+      "u": "https://www.youtube.com/watch?v=1XCuJY8BIRs",
+      "lang": "إنجليزي",
+      "kind": "رابط مباشر",
+      "note": "بديل إنجليزي"
      },
      {
-      "t": "بحث عن بديل إنجليزي مفصل",
-      "u": "https://www.youtube.com/results?search_query=Warcraft%20lore%20legion%20%D8%B3%D8%A7%D8%B1%D8%BA%D9%8A%D8%B1%D8%A7%D8%B3%20%D9%88%D8%A7%D9%84%D9%81%D9%8A%D9%84%D9%82%20%D8%A7%D9%84%D9%85%D8%AD%D8%AA%D8%B1%D9%82%20Nobbel87",
-      "lang": "إنجليزي مطلوب",
-      "kind": "بحث فقط",
-      "note": "بديل عند عدم توفر شرح عربي"
+      "t": "Nobbel87 • قصة سارجيراس",
+      "u": "https://www.youtube.com/watch?v=TtoIGzqzd7s",
+      "lang": "عربي",
+      "kind": "رابط مباشر",
+      "note": ""
      }
     ],
     "img": "assets/worlds/warcraft.webp",
@@ -710,18 +710,18 @@ const WORLDS = [
     "desc": "الإلف الليلي، أزشارا وبئر الخلود.",
     "vs": [
      {
-      "t": "البحث عن شرح عربي طويل",
-      "u": "https://www.youtube.com/results?search_query=Story%20of%20Tales%20%D9%82%D8%B5%D8%A9%20%D9%88%D8%A7%D8%B1%D9%83%D8%B1%D8%A7%D9%81%D8%AA%20%D8%AD%D8%B1%D8%A8%20%D8%A7%D9%84%D9%82%D8%AF%D9%85%D8%A7%D8%A1%20%D9%88%D8%A7%D9%84%D8%A7%D9%86%D9%81%D8%B5%D8%A7%D9%84",
-      "lang": "عربي مطلوب",
-      "kind": "بحث فقط",
-      "note": "لم يُحدد فيديو مباشر بعد"
+      "t": "War of the Ancients (Flying Buttress)",
+      "u": "https://www.youtube.com/watch?v=5542hIdbdsM",
+      "lang": "إنجليزي",
+      "kind": "رابط مباشر",
+      "note": "بديل إنجليزي"
      },
      {
-      "t": "بحث عن بديل إنجليزي مفصل",
-      "u": "https://www.youtube.com/results?search_query=Warcraft%20lore%20ancients%20%D8%AD%D8%B1%D8%A8%20%D8%A7%D9%84%D9%82%D8%AF%D9%85%D8%A7%D8%A1%20%D9%88%D8%A7%D9%84%D8%A7%D9%86%D9%81%D8%B5%D8%A7%D9%84%20Nobbel87",
-      "lang": "إنجليزي مطلوب",
-      "kind": "بحث فقط",
-      "note": "بديل عند عدم توفر شرح عربي"
+      "t": "AboSarah • قصة واركرافت البداية",
+      "u": "https://www.youtube.com/watch?v=m6fT_ZtmCXk",
+      "lang": "عربي",
+      "kind": "رابط مباشر",
+      "note": ""
      }
     ],
     "img": "assets/worlds/warcraft.webp",
@@ -735,18 +735,18 @@ const WORLDS = [
     "desc": "البشر، الأقزام، التنانين، والتاريخ القديم.",
     "vs": [
      {
-      "t": "البحث عن شرح عربي طويل",
-      "u": "https://www.youtube.com/results?search_query=Story%20of%20Tales%20%D9%82%D8%B5%D8%A9%20%D9%88%D8%A7%D8%B1%D9%83%D8%B1%D8%A7%D9%81%D8%AA%20%D9%86%D8%B4%D8%A3%D8%A9%20%D8%A7%D9%84%D9%85%D9%85%D8%A7%D9%84%D9%83%20%D9%88%D8%A7%D9%84%D8%A3%D8%AC%D9%86%D8%A7%D8%B3",
-      "lang": "عربي مطلوب",
-      "kind": "بحث فقط",
-      "note": "لم يُحدد فيديو مباشر بعد"
+      "t": "How Trolls Became Night Elves (Voices of Azeroth)",
+      "u": "https://www.youtube.com/watch?v=JgpwNhVuZwU",
+      "lang": "إنجليزي",
+      "kind": "رابط مباشر",
+      "note": "بديل إنجليزي"
      },
      {
-      "t": "بحث عن بديل إنجليزي مفصل",
-      "u": "https://www.youtube.com/results?search_query=Warcraft%20lore%20kingdoms%20%D9%86%D8%B4%D8%A3%D8%A9%20%D8%A7%D9%84%D9%85%D9%85%D8%A7%D9%84%D9%83%20%D9%88%D8%A7%D9%84%D8%A3%D8%AC%D9%86%D8%A7%D8%B3%20Nobbel87",
-      "lang": "إنجليزي مطلوب",
-      "kind": "بحث فقط",
-      "note": "بديل عند عدم توفر شرح عربي"
+      "t": "Lawllin • ملخص القصة قبل Warcraft 3",
+      "u": "https://www.youtube.com/watch?v=7ncfatdL9CQ",
+      "lang": "عربي",
+      "kind": "رابط مباشر",
+      "note": ""
      }
     ],
     "img": "assets/worlds/warcraft.webp",
@@ -760,18 +760,18 @@ const WORLDS = [
     "desc": "الدريناي والأورك والبوابة المظلمة.",
     "vs": [
      {
-      "t": "البحث عن شرح عربي طويل",
-      "u": "https://www.youtube.com/results?search_query=Story%20of%20Tales%20%D9%82%D8%B5%D8%A9%20%D9%88%D8%A7%D8%B1%D9%83%D8%B1%D8%A7%D9%81%D8%AA%20%D8%AF%D8%B1%D8%A7%D9%8A%D9%86%D9%88%D8%B1%20%D9%88%D9%81%D8%B3%D8%A7%D8%AF%20%D8%A7%D9%84%D8%A3%D9%88%D8%B1%D9%83",
-      "lang": "عربي مطلوب",
-      "kind": "بحث فقط",
-      "note": "لم يُحدد فيديو مباشر بعد"
+      "t": "How the Orcs Came to Azeroth (LoreForge)",
+      "u": "https://www.youtube.com/watch?v=1x_VLN3SlDw",
+      "lang": "إنجليزي",
+      "kind": "رابط مباشر",
+      "note": "بديل إنجليزي"
      },
      {
-      "t": "بحث عن بديل إنجليزي مفصل",
-      "u": "https://www.youtube.com/results?search_query=Warcraft%20lore%20draenor%20%D8%AF%D8%B1%D8%A7%D9%8A%D9%86%D9%88%D8%B1%20%D9%88%D9%81%D8%B3%D8%A7%D8%AF%20%D8%A7%D9%84%D8%A3%D9%88%D8%B1%D9%83%20Nobbel87",
-      "lang": "إنجليزي مطلوب",
-      "kind": "بحث فقط",
-      "note": "بديل عند عدم توفر شرح عربي"
+      "t": "Save Room • قصة Warcraft الكاملة من البوابة المظلمة",
+      "u": "https://www.youtube.com/watch?v=9R5h1cdXzWM",
+      "lang": "عربي",
+      "kind": "رابط مباشر",
+      "note": ""
      }
     ],
     "img": "assets/worlds/warcraft.webp",
@@ -785,18 +785,18 @@ const WORLDS = [
     "desc": "الصراع بين الأورك والبشر.",
     "vs": [
      {
-      "t": "البحث عن شرح عربي طويل",
-      "u": "https://www.youtube.com/results?search_query=Story%20of%20Tales%20%D9%82%D8%B5%D8%A9%20%D9%88%D8%A7%D8%B1%D9%83%D8%B1%D8%A7%D9%81%D8%AA%20%D8%A7%D9%84%D8%AD%D8%B1%D8%A8%20%D8%A7%D9%84%D8%A3%D9%88%D9%84%D9%89%20%E2%80%94%20Warcraft%20I",
-      "lang": "عربي مطلوب",
-      "kind": "بحث فقط",
-      "note": "لم يُحدد فيديو مباشر بعد"
+      "t": "Warcraft: Orcs and Humans, Complete Lore (Bigjuicyhog)",
+      "u": "https://www.youtube.com/watch?v=noi3oPALE6c",
+      "lang": "إنجليزي",
+      "kind": "رابط مباشر",
+      "note": "بديل إنجليزي"
      },
      {
-      "t": "بحث عن بديل إنجليزي مفصل",
-      "u": "https://www.youtube.com/results?search_query=Warcraft%20lore%20wc1%20%D8%A7%D9%84%D8%AD%D8%B1%D8%A8%20%D8%A7%D9%84%D8%A3%D9%88%D9%84%D9%89%20%E2%80%94%20Warcraft%20I%20Nobbel87",
-      "lang": "إنجليزي مطلوب",
-      "kind": "بحث فقط",
-      "note": "بديل عند عدم توفر شرح عربي"
+      "t": "Firebeard • القصة الكاملة لـ Warcraft: Orcs & Humans",
+      "u": "https://www.youtube.com/watch?v=RdjSznPTrZM",
+      "lang": "عربي",
+      "kind": "رابط مباشر",
+      "note": ""
      }
     ],
     "img": "assets/worlds/warcraft.webp",
@@ -810,18 +810,18 @@ const WORLDS = [
     "desc": "توسع الحرب والتحالف.",
     "vs": [
      {
-      "t": "البحث عن شرح عربي طويل",
-      "u": "https://www.youtube.com/results?search_query=Story%20of%20Tales%20%D9%82%D8%B5%D8%A9%20%D9%88%D8%A7%D8%B1%D9%83%D8%B1%D8%A7%D9%81%D8%AA%20%D8%A7%D9%84%D8%AD%D8%B1%D8%A8%20%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A%D8%A9%20%E2%80%94%20Warcraft%20II",
-      "lang": "عربي مطلوب",
-      "kind": "بحث فقط",
-      "note": "لم يُحدد فيديو مباشر بعد"
+      "t": "Warcraft II: Tides of Darkness (Firebeard)",
+      "u": "https://www.youtube.com/watch?v=VnF_np0I7R4",
+      "lang": "إنجليزي",
+      "kind": "رابط مباشر",
+      "note": "بديل إنجليزي"
      },
      {
-      "t": "بحث عن بديل إنجليزي مفصل",
-      "u": "https://www.youtube.com/results?search_query=Warcraft%20lore%20wc2%20%D8%A7%D9%84%D8%AD%D8%B1%D8%A8%20%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A%D8%A9%20%E2%80%94%20Warcraft%20II%20Nobbel87",
-      "lang": "إنجليزي مطلوب",
-      "kind": "بحث فقط",
-      "note": "بديل عند عدم توفر شرح عربي"
+      "t": "Hezoka • قصة وور كرافت الكاملة (الجزء 2)",
+      "u": "https://www.youtube.com/watch?v=LRsinFzVoU4",
+      "lang": "عربي",
+      "kind": "رابط مباشر",
+      "note": ""
      }
     ],
     "img": "assets/worlds/warcraft.webp",
@@ -835,18 +835,18 @@ const WORLDS = [
     "desc": "أرثاس، الطاعون، الفيلق ومعركة هايجال.",
     "vs": [
      {
-      "t": "البحث عن شرح عربي طويل",
-      "u": "https://www.youtube.com/results?search_query=Story%20of%20Tales%20%D9%82%D8%B5%D8%A9%20%D9%88%D8%A7%D8%B1%D9%83%D8%B1%D8%A7%D9%81%D8%AA%20%D8%A7%D9%84%D8%AD%D8%B1%D8%A8%20%D8%A7%D9%84%D8%AB%D8%A7%D9%84%D8%AB%D8%A9%20%E2%80%94%20Warcraft%20III",
-      "lang": "عربي مطلوب",
-      "kind": "بحث فقط",
-      "note": "لم يُحدد فيديو مباشر بعد"
+      "t": "All the Lore of Warcraft 3 (Lawllin)",
+      "u": "https://www.youtube.com/watch?v=P6dLGISAVSU",
+      "lang": "إنجليزي",
+      "kind": "رابط مباشر",
+      "note": "بديل إنجليزي"
      },
      {
-      "t": "بحث عن بديل إنجليزي مفصل",
-      "u": "https://www.youtube.com/results?search_query=Warcraft%20lore%20wc3%20%D8%A7%D9%84%D8%AD%D8%B1%D8%A8%20%D8%A7%D9%84%D8%AB%D8%A7%D9%84%D8%AB%D8%A9%20%E2%80%94%20Warcraft%20III%20Nobbel87",
-      "lang": "إنجليزي مطلوب",
-      "kind": "بحث فقط",
-      "note": "بديل عند عدم توفر شرح عربي"
+      "t": "حملة الأورك • القصة الكاملة لـ Warcraft III",
+      "u": "https://www.youtube.com/watch?v=I4v3g7Ce4NA",
+      "lang": "عربي",
+      "kind": "رابط مباشر",
+      "note": ""
      }
     ],
     "img": "assets/worlds/warcraft.webp",
@@ -860,18 +860,18 @@ const WORLDS = [
     "desc": "صعود ملك الليتش ومصائر إيلدان وأرثاس.",
     "vs": [
      {
-      "t": "البحث عن شرح عربي طويل",
-      "u": "https://www.youtube.com/results?search_query=Story%20of%20Tales%20%D9%82%D8%B5%D8%A9%20%D9%88%D8%A7%D8%B1%D9%83%D8%B1%D8%A7%D9%81%D8%AA%20The%20Frozen%20Throne",
-      "lang": "عربي مطلوب",
-      "kind": "بحث فقط",
-      "note": "لم يُحدد فيديو مباشر بعد"
+      "t": "Warcraft III: The Frozen Throne (Firebeard)",
+      "u": "https://www.youtube.com/watch?v=SaAt3KJrmag",
+      "lang": "إنجليزي",
+      "kind": "رابط مباشر",
+      "note": "بديل إنجليزي"
      },
      {
-      "t": "بحث عن بديل إنجليزي مفصل",
-      "u": "https://www.youtube.com/results?search_query=Warcraft%20lore%20tft%20The%20Frozen%20Throne%20Nobbel87",
-      "lang": "إنجليزي مطلوب",
-      "kind": "بحث فقط",
-      "note": "بديل عند عدم توفر شرح عربي"
+      "t": "Firebeard • قصة Warcraft III: المملكة المهجورة (حملة The Frozen Throne)",
+      "u": "https://www.youtube.com/watch?v=CiMs8BU9cnk",
+      "lang": "عربي",
+      "kind": "رابط مباشر",
+      "note": ""
      }
     ],
     "img": "assets/worlds/warcraft.webp",
@@ -885,18 +885,18 @@ const WORLDS = [
     "desc": "صراعات أزيروث بعد الحرب الثالثة.",
     "vs": [
      {
-      "t": "البحث عن شرح عربي طويل",
-      "u": "https://www.youtube.com/results?search_query=Story%20of%20Tales%20%D9%82%D8%B5%D8%A9%20%D9%88%D8%A7%D8%B1%D9%83%D8%B1%D8%A7%D9%81%D8%AA%20World%20of%20Warcraft%20Classic",
-      "lang": "عربي مطلوب",
-      "kind": "بحث فقط",
-      "note": "لم يُحدد فيديو مباشر بعد"
+      "t": "The Entire Story of WoW Vanilla (SlashSeven)",
+      "u": "https://www.youtube.com/watch?v=_xTOk9w8Kp4",
+      "lang": "إنجليزي",
+      "kind": "رابط مباشر",
+      "note": "بديل إنجليزي"
      },
      {
-      "t": "بحث عن بديل إنجليزي مفصل",
-      "u": "https://www.youtube.com/results?search_query=Warcraft%20lore%20classic%20World%20of%20Warcraft%20Classic%20Nobbel87",
-      "lang": "إنجليزي مطلوب",
-      "kind": "بحث فقط",
-      "note": "بديل عند عدم توفر شرح عربي"
+      "t": "Nobbel87 • قصة WoW Classic وخلفيتها",
+      "u": "https://www.youtube.com/watch?v=MFZuhtcjRDQ",
+      "lang": "عربي",
+      "kind": "رابط مباشر",
+      "note": ""
      }
     ],
     "img": "assets/worlds/warcraft.webp",
@@ -910,18 +910,18 @@ const WORLDS = [
     "desc": "عودة إلى أوتلاند.",
     "vs": [
      {
-      "t": "البحث عن شرح عربي طويل",
-      "u": "https://www.youtube.com/results?search_query=Story%20of%20Tales%20%D9%82%D8%B5%D8%A9%20%D9%88%D8%A7%D8%B1%D9%83%D8%B1%D8%A7%D9%81%D8%AA%20The%20Burning%20Crusade",
-      "lang": "عربي مطلوب",
-      "kind": "بحث فقط",
-      "note": "لم يُحدد فيديو مباشر بعد"
+      "t": "The Burning Crusade, Entire Plot (xDlate)",
+      "u": "https://www.youtube.com/watch?v=IWvBCMRbEg0",
+      "lang": "إنجليزي",
+      "kind": "رابط مباشر",
+      "note": "بديل إنجليزي"
      },
      {
-      "t": "بحث عن بديل إنجليزي مفصل",
-      "u": "https://www.youtube.com/results?search_query=Warcraft%20lore%20tbc%20The%20Burning%20Crusade%20Nobbel87",
-      "lang": "إنجليزي مطلوب",
-      "kind": "بحث فقط",
-      "note": "بديل عند عدم توفر شرح عربي"
+      "t": "Nobbel87 • قصة The Burning Crusade Classic",
+      "u": "https://www.youtube.com/watch?v=miTz4Lf3bns",
+      "lang": "عربي",
+      "kind": "رابط مباشر",
+      "note": ""
      }
     ],
     "img": "assets/worlds/warcraft.webp",
@@ -935,18 +935,18 @@ const WORLDS = [
     "desc": "حملة نورثرند وأرثاس.",
     "vs": [
      {
-      "t": "البحث عن شرح عربي طويل",
-      "u": "https://www.youtube.com/results?search_query=Story%20of%20Tales%20%D9%82%D8%B5%D8%A9%20%D9%88%D8%A7%D8%B1%D9%83%D8%B1%D8%A7%D9%81%D8%AA%20Wrath%20of%20the%20Lich%20King",
-      "lang": "عربي مطلوب",
-      "kind": "بحث فقط",
-      "note": "لم يُحدد فيديو مباشر بعد"
+      "t": "Wrath of the Lich King, Entire Plot (xDlate)",
+      "u": "https://www.youtube.com/watch?v=u4Y9vBH4TLQ",
+      "lang": "إنجليزي",
+      "kind": "رابط مباشر",
+      "note": "بديل إنجليزي"
      },
      {
-      "t": "بحث عن بديل إنجليزي مفصل",
-      "u": "https://www.youtube.com/results?search_query=Warcraft%20lore%20wrath%20Wrath%20of%20the%20Lich%20King%20Nobbel87",
-      "lang": "إنجليزي مطلوب",
-      "kind": "بحث فقط",
-      "note": "بديل عند عدم توفر شرح عربي"
+      "t": "Nobbel87 • قصة ملك الأموات (النسخة الكاملة)",
+      "u": "https://www.youtube.com/watch?v=-dpbWpPrTnk",
+      "lang": "عربي",
+      "kind": "رابط مباشر",
+      "note": ""
      }
     ],
     "img": "assets/worlds/warcraft.webp",
@@ -960,18 +960,18 @@ const WORLDS = [
     "desc": "عودة ديث وينغ وتحول العالم.",
     "vs": [
      {
-      "t": "البحث عن شرح عربي طويل",
-      "u": "https://www.youtube.com/results?search_query=Story%20of%20Tales%20%D9%82%D8%B5%D8%A9%20%D9%88%D8%A7%D8%B1%D9%83%D8%B1%D8%A7%D9%81%D8%AA%20Cataclysm",
-      "lang": "عربي مطلوب",
-      "kind": "بحث فقط",
-      "note": "لم يُحدد فيديو مباشر بعد"
+      "t": "The Entire Story of Deathwing (Thrall Explains)",
+      "u": "https://www.youtube.com/watch?v=VpFkWkCxwZs",
+      "lang": "إنجليزي",
+      "kind": "رابط مباشر",
+      "note": "بديل إنجليزي"
      },
      {
-      "t": "بحث عن بديل إنجليزي مفصل",
-      "u": "https://www.youtube.com/results?search_query=Warcraft%20lore%20cata%20Cataclysm%20Nobbel87",
-      "lang": "إنجليزي مطلوب",
-      "kind": "بحث فقط",
-      "note": "بديل عند عدم توفر شرح عربي"
+      "t": "Kodda • قصة Cataclysm كاملة",
+      "u": "https://www.youtube.com/watch?v=9k0UAfdM1oY",
+      "lang": "عربي",
+      "kind": "رابط مباشر",
+      "note": ""
      }
     ],
     "img": "assets/worlds/warcraft.webp",
@@ -985,18 +985,18 @@ const WORLDS = [
     "desc": "بانداريا، الشا والصراع.",
     "vs": [
      {
-      "t": "البحث عن شرح عربي طويل",
-      "u": "https://www.youtube.com/results?search_query=Story%20of%20Tales%20%D9%82%D8%B5%D8%A9%20%D9%88%D8%A7%D8%B1%D9%83%D8%B1%D8%A7%D9%81%D8%AA%20Mists%20of%20Pandaria",
-      "lang": "عربي مطلوب",
-      "kind": "بحث فقط",
-      "note": "لم يُحدد فيديو مباشر بعد"
+      "t": "Mists of Pandaria, Complete Story (Karazhan Library)",
+      "u": "https://www.youtube.com/watch?v=LCOhZ7Annoo",
+      "lang": "إنجليزي",
+      "kind": "رابط مباشر",
+      "note": "بديل إنجليزي"
      },
      {
-      "t": "بحث عن بديل إنجليزي مفصل",
-      "u": "https://www.youtube.com/results?search_query=Warcraft%20lore%20mop%20Mists%20of%20Pandaria%20Nobbel87",
-      "lang": "إنجليزي مطلوب",
-      "kind": "بحث فقط",
-      "note": "بديل عند عدم توفر شرح عربي"
+      "t": "Nobbel87 • قصة Mists of Pandaria (النسخة الكاملة)",
+      "u": "https://www.youtube.com/watch?v=d9VUcGY9jsc",
+      "lang": "عربي",
+      "kind": "رابط مباشر",
+      "note": ""
      }
     ],
     "img": "assets/worlds/warcraft.webp",
@@ -1010,18 +1010,18 @@ const WORLDS = [
     "desc": "خط زمني بديل في دراينور.",
     "vs": [
      {
-      "t": "البحث عن شرح عربي طويل",
-      "u": "https://www.youtube.com/results?search_query=Story%20of%20Tales%20%D9%82%D8%B5%D8%A9%20%D9%88%D8%A7%D8%B1%D9%83%D8%B1%D8%A7%D9%81%D8%AA%20Warlords%20of%20Draenor",
-      "lang": "عربي مطلوب",
-      "kind": "بحث فقط",
-      "note": "لم يُحدد فيديو مباشر بعد"
+      "t": "All the Lore of Warlords of Draenor (Lawllin)",
+      "u": "https://www.youtube.com/watch?v=QmwBHzoAY-Q",
+      "lang": "إنجليزي",
+      "kind": "رابط مباشر",
+      "note": "بديل إنجليزي"
      },
      {
-      "t": "بحث عن بديل إنجليزي مفصل",
-      "u": "https://www.youtube.com/results?search_query=Warcraft%20lore%20wod%20Warlords%20of%20Draenor%20Nobbel87",
-      "lang": "إنجليزي مطلوب",
-      "kind": "بحث فقط",
-      "note": "بديل عند عدم توفر شرح عربي"
+      "t": "Nobbel87 • قصة Warlords of Draenor (النسخة الكاملة)",
+      "u": "https://www.youtube.com/watch?v=gFhP34imtrE",
+      "lang": "عربي",
+      "kind": "رابط مباشر",
+      "note": ""
      }
     ],
     "img": "assets/worlds/warcraft.webp",
@@ -1035,18 +1035,18 @@ const WORLDS = [
     "desc": "عودة الفيلق المحترق.",
     "vs": [
      {
-      "t": "البحث عن شرح عربي طويل",
-      "u": "https://www.youtube.com/results?search_query=Story%20of%20Tales%20%D9%82%D8%B5%D8%A9%20%D9%88%D8%A7%D8%B1%D9%83%D8%B1%D8%A7%D9%81%D8%AA%20Legion",
-      "lang": "عربي مطلوب",
-      "kind": "بحث فقط",
-      "note": "لم يُحدد فيديو مباشر بعد"
+      "t": "The Story of Legion Summarised (Vress Games)",
+      "u": "https://www.youtube.com/watch?v=Go9y9y5eVuk",
+      "lang": "إنجليزي",
+      "kind": "رابط مباشر",
+      "note": "بديل إنجليزي"
      },
      {
-      "t": "بحث عن بديل إنجليزي مفصل",
-      "u": "https://www.youtube.com/results?search_query=Warcraft%20lore%20legion2%20Legion%20Nobbel87",
-      "lang": "إنجليزي مطلوب",
-      "kind": "بحث فقط",
-      "note": "بديل عند عدم توفر شرح عربي"
+      "t": "Nobbel87 • القصة الكاملة للعبة Legion",
+      "u": "https://www.youtube.com/watch?v=JtHamcLPGao",
+      "lang": "عربي",
+      "kind": "رابط مباشر",
+      "note": ""
      }
     ],
     "img": "assets/worlds/warcraft.webp",
@@ -1060,18 +1060,18 @@ const WORLDS = [
     "desc": "الحرب الرابعة والتهديدات القديمة.",
     "vs": [
      {
-      "t": "البحث عن شرح عربي طويل",
-      "u": "https://www.youtube.com/results?search_query=Story%20of%20Tales%20%D9%82%D8%B5%D8%A9%20%D9%88%D8%A7%D8%B1%D9%83%D8%B1%D8%A7%D9%81%D8%AA%20Battle%20for%20Azeroth",
-      "lang": "عربي مطلوب",
-      "kind": "بحث فقط",
-      "note": "لم يُحدد فيديو مباشر بعد"
+      "t": "The Complete Story of Battle for Azeroth (Shiannas)",
+      "u": "https://www.youtube.com/watch?v=t2_fgMswrGY",
+      "lang": "إنجليزي",
+      "kind": "رابط مباشر",
+      "note": "بديل إنجليزي"
      },
      {
-      "t": "بحث عن بديل إنجليزي مفصل",
-      "u": "https://www.youtube.com/results?search_query=Warcraft%20lore%20bfa%20Battle%20for%20Azeroth%20Nobbel87",
-      "lang": "إنجليزي مطلوب",
-      "kind": "بحث فقط",
-      "note": "بديل عند عدم توفر شرح عربي"
+      "t": "Nobbel87 • ملخص قصة Battle for Azeroth",
+      "u": "https://www.youtube.com/watch?v=dbna4ZwqjF8",
+      "lang": "عربي",
+      "kind": "رابط مباشر",
+      "note": ""
      }
     ],
     "img": "assets/worlds/warcraft.webp",
@@ -1085,18 +1085,18 @@ const WORLDS = [
     "desc": "العوالم الأخروية وقوى الموت.",
     "vs": [
      {
-      "t": "البحث عن شرح عربي طويل",
-      "u": "https://www.youtube.com/results?search_query=Story%20of%20Tales%20%D9%82%D8%B5%D8%A9%20%D9%88%D8%A7%D8%B1%D9%83%D8%B1%D8%A7%D9%81%D8%AA%20Shadowlands",
-      "lang": "عربي مطلوب",
-      "kind": "بحث فقط",
-      "note": "لم يُحدد فيديو مباشر بعد"
+      "t": "The Complete History of Shadowlands (Hidden Azeroth)",
+      "u": "https://www.youtube.com/watch?v=2uv9SWQZ98I",
+      "lang": "إنجليزي",
+      "kind": "رابط مباشر",
+      "note": "بديل إنجليزي"
      },
      {
-      "t": "بحث عن بديل إنجليزي مفصل",
-      "u": "https://www.youtube.com/results?search_query=Warcraft%20lore%20shadow%20Shadowlands%20Nobbel87",
-      "lang": "إنجليزي مطلوب",
-      "kind": "بحث فقط",
-      "note": "بديل عند عدم توفر شرح عربي"
+      "t": "adanzaro • قصة Shadowlands في أقل من 15 دقيقة",
+      "u": "https://www.youtube.com/watch?v=WFGMZhVlynA",
+      "lang": "عربي",
+      "kind": "رابط مباشر",
+      "note": ""
      }
     ],
     "img": "assets/worlds/warcraft.webp",
@@ -1110,18 +1110,18 @@ const WORLDS = [
     "desc": "عودة جزر التنانين.",
     "vs": [
      {
-      "t": "البحث عن شرح عربي طويل",
-      "u": "https://www.youtube.com/results?search_query=Story%20of%20Tales%20%D9%82%D8%B5%D8%A9%20%D9%88%D8%A7%D8%B1%D9%83%D8%B1%D8%A7%D9%81%D8%AA%20Dragonflight",
-      "lang": "عربي مطلوب",
-      "kind": "بحث فقط",
-      "note": "لم يُحدد فيديو مباشر بعد"
+      "t": "Dragonflight's Story Explained (Bellular Warcraft)",
+      "u": "https://www.youtube.com/watch?v=E-NSoBCADaM",
+      "lang": "إنجليزي",
+      "kind": "رابط مباشر",
+      "note": "بديل إنجليزي"
      },
      {
-      "t": "بحث عن بديل إنجليزي مفصل",
-      "u": "https://www.youtube.com/results?search_query=Warcraft%20lore%20dragon%20Dragonflight%20Nobbel87",
-      "lang": "إنجليزي مطلوب",
-      "kind": "بحث فقط",
-      "note": "بديل عند عدم توفر شرح عربي"
+      "t": "Nobbel87 • قصة Dragonflight (النسخة الكاملة)",
+      "u": "https://www.youtube.com/watch?v=Aipy19Xt45U",
+      "lang": "عربي",
+      "kind": "رابط مباشر",
+      "note": ""
      }
     ],
     "img": "assets/worlds/warcraft.webp",
@@ -1135,18 +1135,18 @@ const WORLDS = [
     "desc": "أسرار أعماق أزيروث.",
     "vs": [
      {
-      "t": "البحث عن شرح عربي طويل",
-      "u": "https://www.youtube.com/results?search_query=Story%20of%20Tales%20%D9%82%D8%B5%D8%A9%20%D9%88%D8%A7%D8%B1%D9%83%D8%B1%D8%A7%D9%81%D8%AA%20The%20War%20Within",
-      "lang": "عربي مطلوب",
-      "kind": "بحث فقط",
-      "note": "لم يُحدد فيديو مباشر بعد"
+      "t": "The War Within's Story in 20 Minutes (Bellular Warcraft)",
+      "u": "https://www.youtube.com/watch?v=cUv5uIaSLN4",
+      "lang": "إنجليزي",
+      "kind": "رابط مباشر",
+      "note": "بديل إنجليزي"
      },
      {
-      "t": "بحث عن بديل إنجليزي مفصل",
-      "u": "https://www.youtube.com/results?search_query=Warcraft%20lore%20tww%20The%20War%20Within%20Nobbel87",
-      "lang": "إنجليزي مطلوب",
-      "kind": "بحث فقط",
-      "note": "بديل عند عدم توفر شرح عربي"
+      "t": "Nobbel87 • القصة الكاملة لـ The War Within",
+      "u": "https://www.youtube.com/watch?v=wq46hGRGjHM",
+      "lang": "عربي",
+      "kind": "رابط مباشر",
+      "note": ""
      }
     ],
     "img": "assets/worlds/warcraft.webp",
@@ -1160,18 +1160,18 @@ const WORLDS = [
     "desc": "مرحلة لاحقة من ملحمة Worldsoul؛ التغطية العربية تحتاج تحققًا.",
     "vs": [
      {
-      "t": "البحث عن شرح عربي طويل",
-      "u": "https://www.youtube.com/results?search_query=Story%20of%20Tales%20%D9%82%D8%B5%D8%A9%20%D9%88%D8%A7%D8%B1%D9%83%D8%B1%D8%A7%D9%81%D8%AA%20Midnight",
-      "lang": "عربي مطلوب",
-      "kind": "بحث فقط",
-      "note": "لم يُحدد فيديو مباشر بعد"
+      "t": "Midnight's Story in 20 Minutes (Bellular Warcraft)",
+      "u": "https://www.youtube.com/watch?v=-tAOOCCRK1c",
+      "lang": "إنجليزي",
+      "kind": "رابط مباشر",
+      "note": "بديل إنجليزي"
      },
      {
-      "t": "بحث عن بديل إنجليزي مفصل",
-      "u": "https://www.youtube.com/results?search_query=Warcraft%20lore%20midnight%20Midnight%20Nobbel87",
-      "lang": "إنجليزي مطلوب",
-      "kind": "بحث فقط",
-      "note": "بديل عند عدم توفر شرح عربي"
+      "t": "Nobbel87 • قصة Midnight باختصار",
+      "u": "https://www.youtube.com/watch?v=-9lMgMb6jT4",
+      "lang": "عربي",
+      "kind": "رابط مباشر",
+      "note": ""
      }
     ],
     "img": "assets/worlds/warcraft.webp",
