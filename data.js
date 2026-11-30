@@ -249,10 +249,10 @@ const WORLDS = [
     "desc": "طفولة كريتوس وديموس في إسبرطة؛ فصل رسمي يسبق المغامرات الإغريقية.",
     "vs": [
      {
-      "t": "بحث عن شرح عربي كامل",
-      "u": "https://www.youtube.com/results?search_query=God%20of%20War%20Sons%20of%20Sparta%20%D9%82%D8%B5%D8%A9%20%D9%83%D8%A7%D9%85%D9%84%D8%A9%20%D8%A8%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A",
-      "lang": "عربي غير متحقق",
-      "kind": "بحث",
+      "t": "Gamers Café • قصة كريتوس في Sons of Sparta",
+      "u": "https://www.youtube.com/watch?v=h0BSemLrSQU",
+      "lang": "عربي",
+      "kind": "رابط مباشر",
       "note": ""
      },
      {
@@ -374,11 +374,11 @@ const WORLDS = [
     "desc": "لعبة الهواتف القديمة؛ موضعها قبل الجزء الثاني ضمن عصر كريتوس إله الحرب.",
     "vs": [
      {
-      "t": "بحث عن قصة Betrayal بالعربي",
-      "u": "https://www.youtube.com/results?search_query=God%20of%20War%20Betrayal%202007%20%D9%82%D8%B5%D8%A9%20%D9%83%D8%B1%D9%8A%D8%AA%D9%88%D8%B3%20%D8%A8%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A",
-      "lang": "عربي غير متحقق",
-      "kind": "بحث",
-      "note": ""
+      "t": "سبارتن • شرح قصة God of War Betrayal",
+      "u": "https://www.youtube.com/watch?v=y6nIh1-9JzE",
+      "lang": "عربي",
+      "kind": "رابط مباشر",
+      "note": "مختصر؛ اللعبة نفسها قصة قصيرة"
      },
      {
       "t": "ملخص القصة المكتوب",
@@ -463,10 +463,10 @@ const WORLDS = [
     "desc": "جسر اختياري من القصص المصورة بين العصرين.",
     "vs": [
      {
-      "t": "بحث عن شرح الكوميكس بالعربي",
-      "u": "https://www.youtube.com/results?search_query=God%20of%20War%20Fallen%20God%20%D9%82%D8%B5%D8%A9%20%D8%A7%D9%84%D9%83%D9%88%D9%85%D9%8A%D9%83%D8%B3%20%D8%A8%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A",
-      "lang": "عربي غير متحقق",
-      "kind": "بحث",
+      "t": "Iron Gamer • شرح كوميك Fallen God بالكامل",
+      "u": "https://www.youtube.com/watch?v=xaPtnEeDy4c",
+      "lang": "عربي",
+      "kind": "رابط مباشر",
       "note": ""
      },
      {
